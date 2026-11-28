@@ -1,0 +1,6 @@
+torch>=2.4
+transformers>=5.0
+datasets
+accelerate
+pytest
+# optional: nvidia-modelopt[torch]>=0.48 for --backend modelopt / --export
